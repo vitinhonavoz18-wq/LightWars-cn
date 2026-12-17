@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Light Wars AR Local</string>
+    <string name="tagline">Laser tag em realidade aumentada, 1 contra 1, sem internet.</string>
+    <string name="name_hint">Seu nome de jogador</string>
+    <string name="host_game">HOSPEDAR PARTIDA</string>
+    <string name="join_game">ENTRAR NA PARTIDA</string>
+    <string name="how_to_title">Como jogar</string>
+    <string name="how_to_body">1. Ligue o Wi-Fi e o Bluetooth nos dois celulares (não precisa de internet).\n2. Celular 1 toca em HOSPEDAR; celular 2 toca em ENTRAR.\n3. Aponte a câmera para o adversário: a mira fica <b>verde-água</b> no corpo (12 de dano) e <b>dourada</b> na cabeça (24 de dano).\n4. Toque em FOGO para atirar. FLASH ofusca a tela do adversário por 2 segundos (recarga de 10s).\n5. Quem zerar a vida do outro primeiro vence.</string>
+    <string name="permissions_denied">O jogo precisa de câmera e de acesso a dispositivos próximos para funcionar.</string>
+    <string name="camera_error">Não foi possível iniciar a câmera.</string>
+
+    <string name="you_label">VOCÊ · %1$s</string>
+    <string name="enemy_waiting">ADVERSÁRIO</string>
+    <string name="fire">FOGO</string>
+    <string name="flash">FLASH</string>
+    <string name="flash_cooldown">FLASH %1$ds</string>
+    <string name="miss">ERROU</string>
+    <string name="hit">ACERTOU! −12</string>
+    <string name="headshot">HEADSHOT! −24</string>
+    <string name="flash_hit">OFUSCADO!</string>
+    <string name="fight">LUTEM!</string>
+    <string name="victory">VITÓRIA</string>
+    <string name="defeat">DERROTA</string>
+    <string name="over_score">Sua vida: %1$d · Adversário: %2$d</string>
+    <string name="rematch">REVANCHE</string>
+    <string name="exit">SAIR</string>
+    <string name="back">Voltar</string>
+    <string name="waiting_rematch">Aguardando o adversário aceitar a revanche…</string>
+    <string name="peer_wants_rematch">%1$s quer revanche!</string>
+
+    <string name="status_hosting">Aguardando o adversário entrar…</string>
+    <string name="status_searching">Procurando partida por perto…</string>
+    <string name="status_found">Partida encontrada: %1$s. Conectando…</string>
+    <string name="status_connected">Conectado a %1$s</string>
+    <string name="status_retry">Falha na conexão. Tentando novamente…</string>
+    <string name="status_error">Erro de conexão: %1$s</string>
+    <string name="disconnected_title">Conexão perdida</string>
+    <string name="disconnected_msg">O outro celular se desconectou da partida.</string>
+</resources>

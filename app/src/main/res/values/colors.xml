@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0F1A</color>
+    <color name="surface">#161C2C</color>
+    <color name="lock_body">#00E5C7</color>
+    <color name="lock_head">#FFC83D</color>
+    <color name="damage">#FF3B5C</color>
+    <color name="text_dim">#9AA4BF</color>
+    <color name="hud_bg">#99000000</color>
+</resources>
